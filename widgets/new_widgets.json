@@ -2,9 +2,42 @@
   "version": 4,
   "new_widgets": [
 
-
+ 
+    {
+      "provider": "com.mash.glassywidgets.widget.AayatWidget",
+      "twoWidgetInRow": false
+    }, 
+        {
+      "provider": "com.mash.glassywidgets.widget.DualCalendarPrayerTimesWidget",
+      "twoWidgetInRow": false
+    }, 
     
 
+    
+    {
+      "provider": "com.mash.glassywidgets.widget.Pattern01Widget",
+      "twoWidgetInRow": true
+    }, 
+    
+    {
+      "provider": "com.mash.glassywidgets.widget.Pattern02Widget",
+      "twoWidgetInRow": true
+    }, 
+    
+    {
+      "provider": "com.mash.glassywidgets.widget.Pattern03Widget",
+      "twoWidgetInRow": true
+    },  
+    
+    {
+      "provider": "com.mash.glassywidgets.widget.Pattern04Widget",
+      "twoWidgetInRow": true
+    }, 
+    
+    {
+      "provider": "com.mash.glassywidgets.widget.Pattern05Widget",
+      "twoWidgetInRow": true
+    }, 
     
     {
       "provider": "com.mash.glassywidgets.widget.NextPrayer2x2Widget",
@@ -44,13 +77,14 @@
     {
       "provider": "com.mash.glassywidgets.widget.WorldClockDual2x2Widget",
       "twoWidgetInRow": true
+    },  
+
+    {
+      "provider": "com.mash.glassywidgets.widget.HijriDateWidget",
+      "twoWidgetInRow": true
     }, 
-
-
-    
-
-
-    
+ 
+ 
     {
       "provider": "com.mash.glassywidgets.widget.WideDialWidget",
       "twoWidgetInRow": false
