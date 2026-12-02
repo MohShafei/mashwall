@@ -4,6 +4,10 @@
 
  
     {
+      "provider": "com.mash.glassywidgets.widget.GradientStackTimeWidget",
+      "twoWidgetInRow": false
+    }, 
+    {
       "provider": "com.mash.glassywidgets.widget.MinuteStackClockWidget",
       "twoWidgetInRow": false
     }, 
