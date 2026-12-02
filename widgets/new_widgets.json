@@ -4,9 +4,14 @@
 
  
     {
+      "provider": "com.mash.glassywidgets.widget.MinuteStackClockWidget",
+      "twoWidgetInRow": false
+    }, 
+     {
       "provider": "com.mash.glassywidgets.widget.AayatWidget",
       "twoWidgetInRow": false
     }, 
+    
         {
       "provider": "com.mash.glassywidgets.widget.DualCalendarPrayerTimesWidget",
       "twoWidgetInRow": false
